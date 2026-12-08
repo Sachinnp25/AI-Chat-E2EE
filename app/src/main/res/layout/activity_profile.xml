@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/profileRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F4FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="10dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:id="@+id/profileTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="My Profile"
+                android:textColor="#493477"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/themeToggleButton"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:minWidth="80dp"
+                android:text="☾ Dark"
+                android:textAllCaps="false"
+                android:textColor="#7254A5"
+                android:backgroundTint="#E9E1FF" />
+
+        </LinearLayout>
+
+
+        <!-- Profile Card -->
+        <LinearLayout
+            android:id="@+id/profileCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="24dp"
+            android:background="#E9E1FF">
+
+            <TextView
+                android:id="@+id/avatarInitials"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:gravity="center"
+                android:background="@drawable/profile_avatar_circle"
+                android:text="U"
+                android:textColor="#FFFFFF"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/profileNameLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DISPLAY NAME"
+                android:textColor="#66558A"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:layout_marginTop="26dp" />
+
+            <EditText
+                android:id="@+id/profileDisplayName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter your name"
+                android:singleLine="true"
+                android:maxLength="40"
+                android:inputType="textCapWords"
+                android:textColor="#352653"
+                android:textColorHint="#8B80A5"
+                android:backgroundTint="#7254A5"
+                android:padding="12dp"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/profileEmailLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ACCOUNT EMAIL"
+                android:textColor="#66558A"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:layout_marginTop="22dp" />
+
+            <TextView
+                android:id="@+id/profileEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="user@example.com"
+                android:textColor="#352653"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:paddingTop="10dp"
+                android:gravity="center"
+                android:breakStrategy="high_quality" />
+
+            <Button
+                android:id="@+id/saveProfileButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="Save Changes"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#7254A5"
+                android:layout_marginTop="28dp" />
+
+        </LinearLayout>
+
+
+        <!-- Profile Information -->
+        <TextView
+            android:id="@+id/profileHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your display name is visible to other users in the app."
+            android:textColor="#766B8D"
+            android:textSize="13sp"
+            android:lineSpacingExtra="3dp"
+            android:layout_marginTop="16dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp" />
+
+
+        <!-- AI & Privacy Settings -->
+        <LinearLayout
+            android:id="@+id/aiPrivacyCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:layout_marginTop="20dp"
+            android:background="#E9E1FF">
+
+            <TextView
+                android:id="@+id/aiPrivacyTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="AI &amp; Privacy"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#352653" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="14dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Gemini unread summaries"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:textColor="#352653" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Summarize unread messages with AI"
+                        android:textSize="12sp"
+                        android:textColor="#66558A"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+                <Switch
+                    android:id="@+id/aiSummarySwitch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="false"
+                    android:contentDescription="Enable Gemini unread summaries" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/aiPrivacyDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="When enabled, unread message text is sent to Google Gemini through your Supabase server for summarization. Messages are decrypted on your device before being sent. You can disable this anytime."
+                android:textSize="12sp"
+                android:textColor="#66558A"
+                android:lineSpacingExtra="3dp"
+                android:layout_marginTop="12dp" />
+
+        </LinearLayout>
+
+
+        <!-- Logout -->
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Logout"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#7254A5"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="24dp" />
+
+    </LinearLayout>
+
+</ScrollView>

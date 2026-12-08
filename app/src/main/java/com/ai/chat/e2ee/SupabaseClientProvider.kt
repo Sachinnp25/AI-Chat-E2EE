@@ -4,6 +4,8 @@ package com.ai.chat.e2ee
 import io.github.jan.supabase.auth.Auth
 import io.github.jan.supabase.createSupabaseClient
 import io.github.jan.supabase.postgrest.Postgrest
+import io.github.jan.supabase.realtime.Realtime
+import io.github.jan.supabase.functions.Functions
 
 object SupabaseClientProvider {
 
@@ -19,5 +21,7 @@ object SupabaseClientProvider {
     ) {
         install(Auth)
         install(Postgrest)
+        install(Realtime)
+        install(Functions)
     }
 }

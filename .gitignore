@@ -31,3 +31,16 @@ local.properties
 # OS files
 Thumbs.db
 .DS_Store
+# Node.js dependencies
+node_modules/
+
+# VS Code settings
+.vscode/
+# Supabase local CLI metadata
+supabase/.temp/
+
+# Node.js dependencies
+node_modules/
+
+# VS Code settings
+.vscode/
